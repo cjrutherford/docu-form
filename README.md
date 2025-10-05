@@ -1,4 +1,4 @@
-# @dynamicform/docu-form
+# docu-form
 
 A schema-driven, document-style form editor for React.
 
@@ -7,11 +7,11 @@ This library provides a `GenericEditor` component that renders a dynamic form ba
 ## Installation
 
 ```bash
-pnpm add @dynamicform/docu-form
+pnpm add docu-form
 # or
-npm install @dynamicform/docu-form
+npm install docu-form
 # or
-yarn add @dynamicform/docu-form
+yarn add docu-form
 ```
 
 ## Basic Usage
@@ -20,7 +20,7 @@ First, define a schema for your form:
 
 ```tsx
 // my-schema.ts
-import { FormSchema } from '@dynamicform/docu-form';
+import { FormSchema } from 'docu-form';
 
 export const mySchema: FormSchema = {
   metadataFields: [
@@ -55,11 +55,11 @@ Then, use the `GenericEditor` in your React application:
 ```tsx
 // App.tsx
 import { useState } from 'react';
-import { GenericEditor } from '@dynamicform/docu-form';
+import { GenericEditor } from 'docu-form';
 import { mySchema } from './my-schema';
 
 // Import the library's CSS for base styling
-import '@dynamicform/docu-form/index.css';
+import 'docu-form/index.css';
 
 function App() {
   const [formData, setFormData] = useState({});

@@ -1,4 +1,4 @@
-# Publishing Guide for @dynamicform/docu-form
+# Publishing Guide for docu-form
 
 ## Prerequisites
 
@@ -73,8 +73,8 @@ jobs:
           node-version: '18'
           registry-url: 'https://registry.npmjs.org'
       - run: pnpm install
-      - run: pnpm --filter @dynamicform/docu-form build
-      - run: pnpm --filter @dynamicform/docu-form publish
+      - run: pnpm --filter docu-form build
+      - run: pnpm --filter docu-form publish
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 ```
@@ -95,18 +95,20 @@ The published package includes:
 Once published, users can install with:
 
 ```bash
-npm install @dynamicform/docu-form
+npm install docu-form
 # or
-yarn add @dynamicform/docu-form
+yarn add docu-form
 # or  
-pnpm add @dynamicform/docu-form
+pnpm add docu-form
 ```
 
 And import in their projects:
 
 ```tsx
-import { GenericEditor } from '@dynamicform/docu-form';
-import type { GenericEditorProps } from '@dynamicform/docu-form';
+```tsx
+import { GenericEditor } from 'docu-form';
+import type { GenericEditorProps } from 'docu-form';
+```
 ```
 
 ## Troubleshooting

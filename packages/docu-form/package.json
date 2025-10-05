@@ -1,5 +1,5 @@
 {
-  "name": "@dynamicform/docu-form",
+  "name": "docu-form",
   "private": false,
   "version": "0.1.0",
   "description": "A schema-driven, document-style form editor for React.",
@@ -66,13 +66,13 @@
     "document-form"
   ],
   "license": "MIT",
-  "author": "Your Name",
-  "homepage": "https://github.com/yourusername/docu-form#readme",
+  "author": "cjrutherford",
+  "homepage": "https://github.com/cjrutherford/docu-form#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yourusername/docu-form.git"
+    "url": "git+https://github.com/cjrutherford/docu-form.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/docu-form/issues"
+    "url": "https://github.com/cjrutherford/docu-form/issues"
   }
 }
